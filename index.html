@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0E0E0E" />
+    <meta name="description" content="3P clothing for men, women and children, with accessories to match." />
+    <meta property="og:site_name" content="3P" />
+    <meta property="og:title" content="3P" />
+    <meta property="og:url" content="https://3pfashion.com/" />
+    <meta property="og:description" content="3P clothing for men, women and children, with accessories to match." />
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link rel="icon" type="image/jpeg" href="/src/assets/logo/3p-logo.jpg" />
+    <title>3P</title>
+    <script>
+      // Use the saved colours before the page paints, so it never flashes.
+      try {
+        const saved = JSON.parse(localStorage.getItem('3p-theme'))
+        if (typeof saved === 'string') document.documentElement.dataset.theme = saved
+      } catch {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

@@ -1,0 +1,63 @@
+/* =====================================================================
+   COLOUR THEMES: change the site's colours here.
+   To add a theme: copy a block, give it a new name, then add that name to
+   src/config/themes.js so it appears in the colour menu.
+
+   paper  = page background      accent       = gold text, links, outlines
+   card   = cards and fields     accent-hover = the same, on hover
+   line   = thin borders         stitch       = the dashed gold stitch
+   ink    = main text            error        = form errors
+   muted  = secondary text
+   ===================================================================== */
+
+[data-theme='light'] {
+  --color-paper: #f8f3e8;
+  --color-card: #fffdf8;
+  --color-line: #ddd3bf;
+  --color-ink: #1b1815;
+  --color-muted: #6a6254;
+  --color-accent: #80590c;
+  --color-accent-hover: #57400f;
+  --color-stitch: #b98a2e;
+  --color-error: #a3301d;
+  color-scheme: light;
+}
+
+[data-theme='dark'] {
+  --color-paper: #0e0e0e;
+  --color-card: #181818;
+  --color-line: #2f2c28;
+  --color-ink: #f5f1e8;
+  --color-muted: #a39e95;
+  --color-accent: #d4a84b;
+  --color-accent-hover: #f2d27e;
+  --color-stitch: #d4a84b;
+  --color-error: #f0907c;
+  color-scheme: dark;
+}
+
+[data-theme='emerald'] {
+  --color-paper: #0b2a21;
+  --color-card: #12362b;
+  --color-line: #2c5445;
+  --color-ink: #f6f0e0;
+  --color-muted: #afc0b4;
+  --color-accent: #dfb85f;
+  --color-accent-hover: #f5da94;
+  --color-stitch: #d4a84b;
+  --color-error: #ffab98;
+  color-scheme: dark;
+}
+
+[data-theme='maroon'] {
+  --color-paper: #2f0d14;
+  --color-card: #3d151d;
+  --color-line: #64323b;
+  --color-ink: #f9efe4;
+  --color-muted: #cfb3ae;
+  --color-accent: #e3ba66;
+  --color-accent-hover: #f7dc98;
+  --color-stitch: #d4a84b;
+  --color-error: #ffb09f;
+  color-scheme: dark;
+}
